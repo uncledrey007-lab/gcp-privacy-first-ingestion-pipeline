@@ -1,0 +1,2 @@
+project_id = "your-enterprise-gcp-project-id"
+region     = "europe-north1"
