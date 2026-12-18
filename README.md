@@ -1,4 +1,4 @@
-![Architecture & IaC Validation](https://github.com/uncledrey007-lab/gcp-privacy-first-ingestion-pipeline/actions/workflows/ci.yml/badge.svg?branch=main)
+![Architecture & IaC Validation](https://github.com/uncledrey007-lab/gcp-privacy-first-ingestion-pipeline/actions/workflows/ci.yml/badge.svg?event=push)
 
 # Privacy-First Server-Side Ingestion & Attribution Pipeline on GCP
 
