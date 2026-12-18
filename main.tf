@@ -185,14 +185,14 @@ resource "google_bigquery_table" "conversion_events" {
   clustering = ["event_type", "campaign_id"]
 
   schema = jsonencode([
-    {"name": "event_id", "type": "STRING", "mode": "REQUIRED"},
-    {"name": "event_timestamp", "type": "TIMESTAMP", "mode": "REQUIRED"},
-    {"name": "user_pseudo_id", "type": "STRING", "mode": "REQUIRED"},
-    {"name": "hashed_email", "type": "STRING", "mode": "NULLABLE"},
-    {"name": "event_type", "type": "STRING", "mode": "REQUIRED"},
-    {"name": "conversion_value", "type": "NUMERIC", "mode": "NULLABLE"},
-    {"name": "currency", "type": "STRING", "mode": "NULLABLE"},
-    {"name": "campaign_id", "type": "STRING", "mode": "NULLABLE"},
-    {"name": "gclid", "type": "STRING", "mode": "NULLABLE"}
+    { name = "event_id", type = "STRING", mode = "REQUIRED" },
+    { name = "event_timestamp", type = "TIMESTAMP", mode = "REQUIRED" },
+    { name = "user_pseudo_id", type = "STRING", mode = "REQUIRED" },
+    { name = "hashed_email", type = "STRING", mode = "NULLABLE" },
+    { name = "event_type", type = "STRING", mode = "REQUIRED" },
+    { name = "conversion_value", type = "NUMERIC", mode = "NULLABLE" },
+    { name = "currency", type = "STRING", mode = "NULLABLE" },
+    { name = "campaign_id", type = "STRING", mode = "NULLABLE" },
+    { name = "gclid", type = "STRING", mode = "NULLABLE" }
   ])
 }
