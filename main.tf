@@ -49,15 +49,23 @@ resource "google_compute_security_policy" "waf_policy" {
         src_ip_ranges = ["*"]
       }
     }
-    rate_limit_threshold {
-      count        = 100
-      interval_sec = 60
+    rate_limit_options {
+      conform_action = "allow"
+      exceed_action  = "deny(429)"
+      enforce_on_key = "IP"
+
+      rate_limit_threshold {
+        count        = 100
+        interval_sec = 60
+      }
+
+      ban_threshold {
+        count        = 200
+        interval_sec = 60
+      }
+
+      ban_duration_sec = 300
     }
-    ban_threshold {
-      count        = 200
-      interval_sec = 60
-    }
-    ban_duration_sec = 300
     description      = "Throttle abusive volumetric client IPs"
   }
 
