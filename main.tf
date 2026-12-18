@@ -20,10 +20,10 @@ resource "google_compute_security_policy" "waf_policy" {
 
   rule {
     action   = "deny(403)"
-    priority = "1000"
+    priority = 1000
     match {
       expr {
-        expression = "evaluatePreconfiguredWaf('sqli-v33-stable', {'sensitivity': 1})"
+        expression = "evaluatePreconfiguredExpr('sqli-v33-stable', {'sensitivity': 1})"
       }
     }
     description = "Block OWASP SQL Injection attacks"
@@ -31,10 +31,10 @@ resource "google_compute_security_policy" "waf_policy" {
 
   rule {
     action   = "deny(403)"
-    priority = "1001"
+    priority = 1001
     match {
       expr {
-        expression = "evaluatePreconfiguredWaf('xss-v33-stable', {'sensitivity': 1})"
+        expression = "evaluatePreconfiguredExpr('xss-v33-stable', {'sensitivity': 1})"
       }
     }
     description = "Block OWASP XSS attacks"
@@ -42,7 +42,7 @@ resource "google_compute_security_policy" "waf_policy" {
 
   rule {
     action   = "rate_based_ban"
-    priority = "2000"
+    priority = 2000
     match {
       versioned_expr = "SRC_IPS_V1"
       config {
@@ -63,7 +63,7 @@ resource "google_compute_security_policy" "waf_policy" {
 
   rule {
     action   = "allow"
-    priority = "2147483647"
+    priority = 2147483647
     match {
       versioned_expr = "SRC_IPS_V1"
       config {
