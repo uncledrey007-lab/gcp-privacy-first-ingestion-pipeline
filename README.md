@@ -2,7 +2,7 @@
 
 # Privacy-First Server-Side Ingestion & Attribution Pipeline on GCP
 
-**Author:** Dare Clement, O. | MarTech, Cloud & Systems Architect ([LinkedIn](https://https://linkedin.com/in/uncledrey007) · [Portfolio](https://uncledrey.com))  
+**Author:** Dare Clement, O. | MarTech, Cloud & Systems Architect ([LinkedIn](https://www.linkedin.com/in/uncledrey007) · [Portfolio](https://uncledrey.com))  
 **Primary Cloud:** Google Cloud Platform (GCP) | **Region:** `europe-north1` (Hamina, Finland)
 
 ![Architecture Blueprint](https://github.com/uncledrey007-lab/gcp-privacy-first-ingestion-pipeline/raw/main/privacy_first_ingestion_architecture.png)

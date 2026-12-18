@@ -90,7 +90,7 @@ resource "google_cloud_run_v2_service" "ingestion_service" {
 
     containers {
       image = "${var.region}-docker.pkg.dev/${var.project_id}/app-repo/ingestion-gateway:v1.0.0"
-      
+
       resources {
         limits = {
           cpu    = "1000m"
