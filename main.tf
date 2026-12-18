@@ -83,7 +83,7 @@ resource "google_service_account" "cloud_run_sa" {
 resource "google_cloud_run_v2_service" "ingestion_service" {
   name     = "cr-ingestion-gateway"
   location = var.region
-  ingress  = "INGRESS_TRAFFIC_INTERNAL_LOAD_BALANCER"
+  ingress  = "INGRESS_TRAFFIC_INTERNAL_ONLY"
 
   template {
     service_account = google_service_account.cloud_run_sa.email
